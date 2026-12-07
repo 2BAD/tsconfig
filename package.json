@@ -32,12 +32,12 @@
   "peerDependencies": {
     "typescript": ">=5.8"
   },
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=24"
   },
   "volta": {
     "node": "24.23.0",
-    "pnpm": "12.25.1"
+    "pnpm": "12.26.0"
   }
 }
